@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EngiCore | Advanced Engineering Hub</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <nav class="sidebar">
+            <h2 style="text-align: center; padding: 20px 0; color: white;">⚙️ EngiCore</h2>
+            
+            <div class="search-box" style="padding: 0 15px; margin-bottom: 20px;">
+                <input type="text" id="global-search" placeholder="🔍 Search formulas, topics..." 
+                       style="width: 100%; padding: 10px; border-radius: 5px; border: none; outline: none; background: #34495e; color: white;">
+            </div>
+
+            <ul id="nav-links">
+                <li data-target="home" class="active"><i class="fas fa-home"></i> Dashboard</li>
+                <li data-target="pee"><i class="fas fa-bolt"></i> EE Principles</li>
+                <li data-target="ebt"><i class="fas fa-battery-full"></i> Battery Tech</li>
+                <li data-target="dcd"><i class="fas fa-microchip"></i> Digital Circuits</li>
+                <li data-target="math"><i class="fas fa-square-root-variable"></i> Math & Calculus</li>
+            </ul>
+        </nav>
+
+        <main class="content" id="main-content">
+            </main>
+    </div>
+
+    <script src="data.js"></script> 
+    <script src="script.js"></script>
+</body>
+</html>
